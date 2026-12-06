@@ -6,6 +6,9 @@
 <title data-ko="POS Sales Agent — 매출을 보여주는 게 아니라, 오늘 뭘 해야 할지 알려줍니다" data-en="POS Sales Agent — We don't just show your sales, we tell you what to do today">POS Sales Agent — 매출을 보여주는 게 아니라, 오늘 뭘 해야 할지 알려줍니다</title>
 <meta name="description" data-ko="Square POS 매출을 실시간으로 읽어 한국어 아침 브리핑과 행동 제안으로 바꾸는 에이전트. 읽기 전용, Square 단독, 알림 3종. 데모 페이지 — 모든 숫자는 샘플 데이터입니다." data-en="An agent that reads Square POS sales in real time and turns them into a Korean morning briefing and action suggestions. Read-only, Square only, 3 alerts. Demo page — all numbers are sample data." content="Square POS 매출을 실시간으로 읽어 한국어 아침 브리핑과 행동 제안으로 바꾸는 에이전트. 읽기 전용, Square 단독, 알림 3종. 데모 페이지 — 모든 숫자는 샘플 데이터입니다.">
 <link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b6e4f">
+<link rel="apple-touch-icon" href="icon.svg">
 </head>
 <body>
 
@@ -32,13 +35,14 @@
       <span data-ko="Square 단독 · OAuth 연결" data-en="Square only · OAuth connection">Square 단독 · OAuth 연결</span>
       <span data-ko="읽기 전용 — 쓰기 없음" data-en="Read-only — no writes">읽기 전용 — 쓰기 없음</span>
       <span data-ko="알림 3종만" data-en="Just 3 alerts">알림 3종만</span>
+      <span data-ko="앱스토어 없이 홈 화면에 설치" data-en="Install from your home screen — no app store">앱스토어 없이 홈 화면에 설치</span>
       <span data-ko="매일 아침 07:30 브리핑" data-en="Morning briefing every day at 07:30">매일 아침 07:30 브리핑</span>
     </div>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#demo" data-ko="오늘 매출 데모 보기" data-en="See today's sales demo">오늘 매출 데모 보기</a>
       <a class="btn btn-ghost" href="#price" data-ko="가격 가설 $49/월" data-en="Pricing hypothesis: $49/mo">가격 가설 $49/월</a>
     </div>
-    <p class="hero-note" data-ko="별도 앱 설치 없음 · 휴대폰 브라우저에서 열리는 웹 화면 + 메시지 형태의 브리핑" data-en="No app to install — a web page in your phone browser, plus briefings by message">별도 앱 설치 없음 · 휴대폰 브라우저에서 열리는 웹 화면 + 메시지 형태의 브리핑</p>
+    <p class="hero-note" data-ko="앱스토어 설치 없음 · 홈 화면에 추가하면 앱처럼 열리고, 알림을 푸시로 받을 수 있습니다" data-en="No app store install — add it to your home screen and it opens like an app, with briefings and alerts as push notifications">앱스토어 설치 없음 · 홈 화면에 추가하면 앱처럼 열리고, 알림을 푸시로 받을 수 있습니다</p>
   </div>
 </section>
 
@@ -172,6 +176,51 @@
   </div>
 </section>
 
+<!-- INSTALL (PWA) -->
+<section id="install" class="section">
+  <div class="wrap">
+    <h2><span data-ko="폰에 설치하고 알림 받기" data-en="Install on your phone">폰에 설치하고 알림 받기</span> <span class="en-sub" data-ko="Install on your phone — no app store" data-en="">Install on your phone — no app store</span></h2>
+    <p class="section-lead" data-ko="앱스토어 심사가 없고, 설치도 10초입니다. 홈 화면에 추가하면 앱처럼 열리고, 브리핑과 알림을 푸시로 받을 수 있습니다." data-en="No app-store review, and installing takes about 10 seconds. Add it to your home screen and it opens like an app — with briefings and alerts as push notifications.">앱스토어 심사가 없고, 설치도 10초입니다. 홈 화면에 추가하면 앱처럼 열리고, 브리핑과 알림을 푸시로 받을 수 있습니다.</p>
+
+    <div class="demo-banner" data-ko="파일럿 계획 기능 — 이 데모 페이지에서는 실제 푸시 알림이 오지 않습니다. 아래 숫자와 메시지는 샘플입니다." data-en="Planned for the pilot — this demo page sends no real push notifications. All numbers and messages below are samples.">파일럿 계획 기능 — 이 데모 페이지에서는 실제 푸시 알림이 오지 않습니다. 아래 숫자와 메시지는 샘플입니다.</div>
+
+    <div class="install-grid">
+      <div class="card install-card">
+        <h3><span data-ko="아이폰 (Safari)" data-en="iPhone (Safari)">아이폰 (Safari)</span></h3>
+        <ol class="steps">
+          <li><strong data-ko="Safari에서 이 페이지를 엽니다." data-en="Open this page in Safari.">Safari에서 이 페이지를 엽니다.</strong> <span data-ko="크롬이 아니라 Safari여야 합니다." data-en="It must be Safari, not Chrome.">크롬이 아니라 Safari여야 합니다.</span></li>
+          <li><strong data-ko="하단 공유 버튼을 누릅니다." data-en="Tap the Share button at the bottom.">하단 공유 버튼을 누릅니다.</strong> <span data-ko="네모 위 화살표 아이콘입니다." data-en="The square-with-arrow icon.">네모 위 화살표 아이콘입니다.</span></li>
+          <li><strong data-ko="“홈 화면에 추가”를 누릅니다." data-en="Tap “Add to Home Screen.”">“홈 화면에 추가”를 누릅니다.</strong> <span data-ko="홈 화면에 앱 아이콘이 생기면 끝입니다." data-en="When the app icon appears on your home screen, you're done.">홈 화면에 앱 아이콘이 생기면 끝입니다.</span></li>
+        </ol>
+      </div>
+      <div class="card install-card">
+        <h3><span data-ko="안드로이드 (Chrome)" data-en="Android (Chrome)">안드로이드 (Chrome)</span></h3>
+        <ol class="steps">
+          <li><strong data-ko="Chrome에서 이 페이지를 엽니다." data-en="Open this page in Chrome.">Chrome에서 이 페이지를 엽니다.</strong></li>
+          <li><strong data-ko="우측 상단 메뉴(점 3개)를 누릅니다." data-en="Tap the menu (three dots) at the top right.">우측 상단 메뉴(점 3개)를 누릅니다.</strong></li>
+          <li><strong data-ko="“홈 화면에 추가” 또는 “앱 설치”를 누릅니다." data-en="Tap “Add to Home screen” or “Install app.”">“홈 화면에 추가” 또는 “앱 설치”를 누릅니다.</strong> <span data-ko="홈 화면에 앱 아이콘이 생기면 끝입니다." data-en="When the app icon appears on your home screen, you're done.">홈 화면에 앱 아이콘이 생기면 끝입니다.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <h3 class="install-subhead" data-ko="설치하고 알림을 허용하면, 푸시로 도착합니다" data-en="Once installed, with notifications allowed, these arrive as push notifications">설치하고 알림을 허용하면, 푸시로 도착합니다</h3>
+    <ul class="push-list">
+      <li><strong data-ko="매출 급감 알림" data-en="Sales-drop alert">매출 급감 알림</strong> — <span data-ko="오늘 매출이 평소보다 30% 이상 낮을 때" data-en="when today's sales are 30%+ below normal">오늘 매출이 평소보다 30% 이상 낮을 때</span></li>
+      <li><strong data-ko="품절 위험 알림" data-en="Sellout-risk alert">품절 위험 알림</strong> — <span data-ko="인기 메뉴가 마감 전에 떨어질 것 같을 때" data-en="when a popular menu may sell out before closing">인기 메뉴가 마감 전에 떨어질 것 같을 때</span></li>
+      <li><strong data-ko="마감 요약" data-en="Closing summary">마감 요약</strong> — <span data-ko="영업 종료 후 30분 이내, 하루를 한 장으로" data-en="within 30 minutes after closing — the whole day on one page">영업 종료 후 30분 이내, 하루를 한 장으로</span></li>
+      <li><strong data-ko="아침 브리핑 07:30" data-en="Morning briefing, 07:30">아침 브리핑 07:30</strong> — <span data-ko="어제 마감 요약 + 오늘 제안 최대 3개" data-en="yesterday's closing summary + up to 3 suggestions for today">어제 마감 요약 + 오늘 제안 최대 3개</span></li>
+    </ul>
+    <p class="section-lead" data-ko="알림은 하루 1회만, 야간(22:00–07:00)에는 오지 않습니다. 오탐이 3회 쌓이면 해당 알림은 자동으로 멈춥니다." data-en="Each alert arrives at most once a day, never at night (10 PM–7 AM). If an alert is wrong 3 times, it stops automatically.">알림은 하루 1회만, 야간(22:00–07:00)에는 오지 않습니다. 오탐이 3회 쌓이면 해당 알림은 자동으로 멈춥니다.</p>
+
+    <div class="accuracy-note">
+      <p><strong data-ko="아이폰 조건 — 꼭 확인하세요" data-en="iPhone condition — please read">아이폰 조건 — 꼭 확인하세요</strong></p>
+      <p data-ko="아이폰에서는 iOS 16.4 이상에서만 웹 푸시 알림이 되며, Safari에서 홈 화면에 추가한 뒤 알림 허용을 켜야 합니다. 브라우저에서만 열어본 상태에서는 푸시가 오지 않습니다." data-en="On iPhone, web push notifications work only on iOS 16.4 or later, and only after you add the page to your home screen from Safari and turn notifications on. Opening it in the browser alone is not enough.">아이폰에서는 iOS 16.4 이상에서만 웹 푸시 알림이 되며, Safari에서 홈 화면에 추가한 뒤 알림 허용을 켜야 합니다. 브라우저에서만 열어본 상태에서는 푸시가 오지 않습니다.</p>
+      <p data-ko="안드로이드는 조건이 더 간단합니다. Chrome에서 홈 화면에 추가하고 알림을 허용하면 됩니다." data-en="Android is simpler: add it to your home screen from Chrome and allow notifications.">안드로이드는 조건이 더 간단합니다. Chrome에서 홈 화면에 추가하고 알림을 허용하면 됩니다.</p>
+      <p data-ko="파일럿 1단계는 문자·메시지 형태의 브리핑이며, PWA 푸시는 그 다음 단계(1.5단계)로, 설치한 사장님부터 적용합니다." data-en="In the pilot, step 1 is the briefing by text or message; PWA push is the next step (step 1.5), starting with owners who have installed it.">파일럿 1단계는 문자·메시지 형태의 브리핑이며, PWA 푸시는 그 다음 단계(1.5단계)로, 설치한 사장님부터 적용합니다.</p>
+    </div>
+  </div>
+</section>
+
 <!-- WHY NOT A DASHBOARD -->
 <section class="section alt">
   <div class="wrap">
@@ -290,7 +339,7 @@
       </details>
       <details>
         <summary data-ko="앱을 설치해야 하나요?" data-en="Do I need to install an app?">앱을 설치해야 하나요?</summary>
-        <p data-ko="아니요. 별도 앱 설치를 요구하지 않습니다. 휴대폰 브라우저에서 열리는 웹 화면과 문자·메시지 형태의 브리핑으로 시작합니다." data-en="No. There's no app to install. It starts as a web page in your phone browser, plus briefings by text or message.">아니요. 별도 앱 설치를 요구하지 않습니다. 휴대폰 브라우저에서 열리는 웹 화면과 문자·메시지 형태의 브리핑으로 시작합니다.</p>
+        <p data-ko="아니요. 앱스토어 설치는 필요 없습니다. 이 페이지를 홈 화면에 추가하면 앱처럼 열리는 PWA(웹앱)입니다. 설치하면 브리핑과 알림 3종을 푸시로 받을 수 있습니다. 아이폰은 iOS 16.4 이상에서 Safari로 홈 화면에 추가해야 푸시가 됩니다." data-en="No. There's no app-store install. Add this page to your home screen and it opens like an app (a PWA web app). Once installed, you can receive briefings and the 3 alerts as push notifications. On iPhone, push requires iOS 16.4 or later and adding it to the home screen from Safari.">아니요. 앱스토어 설치는 필요 없습니다. 이 페이지를 홈 화면에 추가하면 앱처럼 열리는 PWA(웹앱)입니다. 설치하면 브리핑과 알림 3종을 푸시로 받을 수 있습니다. 아이폰은 iOS 16.4 이상에서 Safari로 홈 화면에 추가해야 푸시가 됩니다.</p>
       </details>
       <details>
         <summary data-ko="숫자가 틀리면 어떻게 하나요?" data-en="What if the numbers are wrong?">숫자가 틀리면 어떻게 하나요?</summary>
@@ -334,6 +383,11 @@
     b.addEventListener('click', function () { setLang(b.dataset.lang); });
   });
   setLang(initial);
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
 })();
 </script>
 

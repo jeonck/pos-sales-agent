@@ -1,0 +1,1 @@
+{"background_color":"#ffffff","description":"Square POS 매출을 읽어 한국어 아침 브리핑과 행동 제안으로 바꾸는 에이전트. 읽기 전용, Square 단독, 알림 3종.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"lang":"ko","name":"POS Sales Agent","orientation":"portrait","scope":".","short_name":"POS Agent","start_url":".","theme_color":"#0b6e4f"}

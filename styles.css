@@ -166,6 +166,15 @@ tr:last-child td { border-bottom: 0; }
 .price-includes { padding-left: 20px; }
 .price-includes li { margin-bottom: 6px; }
 
+/* Install (PWA) */
+.install-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 20px; }
+.install-card h3 { color: var(--accent); }
+.steps { padding-left: 20px; margin: 0; }
+.steps li { margin-bottom: 10px; }
+.install-subhead { margin-top: 28px; }
+.push-list { padding-left: 20px; }
+.push-list li { margin-bottom: 8px; }
+
 /* FAQ */
 .faq details { border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 14px 18px; margin-bottom: 10px; }
 .faq summary { font-weight: 800; cursor: pointer; }
@@ -181,5 +190,6 @@ footer strong { color: #fff; }
   .kpi-grid { grid-template-columns: repeat(4, 1fr); }
   .demo-grid { grid-template-columns: 1.2fr 1fr; }
   .alert-grid { grid-template-columns: repeat(3, 1fr); }
+  .install-grid { grid-template-columns: repeat(2, 1fr); }
   .diff-grid, .verdict-grid { grid-template-columns: repeat(3, 1fr); }
 }

@@ -42,10 +42,32 @@ labeled as such on the page.
 ## Files
 
 - `index.html` — the whole page (hero, demo dashboard, 07:30 briefing mock,
-  3 alerts, POS-vs-agent comparison, D1–D10 pilot schedule, Go/No-go criteria,
-  price hypothesis, FAQ)
+  3 alerts, **install on your phone (PWA)**, POS-vs-agent comparison, D1–D10
+  pilot schedule, Go/No-go criteria, price hypothesis, FAQ)
 - `styles.css` — all styling; mobile-first, system fonts only, no build step,
   no external JS libraries
+- `manifest.webmanifest` — PWA manifest (name "POS Sales Agent", short_name
+  "POS Agent", display standalone, theme color #0b6e4f, start_url ".")
+- `sw.js` — minimal service worker: cache-first for the app shell
+  (index.html, styles.css, manifest, icon), offline fallback message
+- `icon.svg` — **placeholder icon** (green rounded square with white bars);
+  replace with a real brand icon before launch
+
+## PWA — installable, but no live push on this demo page
+
+- The site is a real installable PWA: a manifest is linked, a service
+  worker is registered, and it can be added to a phone's home screen
+  (iPhone: Safari → Share → Add to Home Screen; Android: Chrome menu →
+  Add to Home screen / Install app).
+- The "Install on your phone" section on the page explains the 3-step
+  install per phone, and that the 3 alerts + 07:30 briefing arrive as push
+  notifications **after installing and allowing notifications** — with the
+  honest iOS condition (iOS 16.4+, only when added to the home screen;
+  Android is simpler).
+- **This demo page sends no real push notifications.** Push is a planned
+  pilot feature (step 1.5, after the text/message briefing of step 1); the
+  page says so explicitly. No push subscription or notification is wired
+  up here — the service worker only caches the app shell for offline use.
 
 ## How to view it
 
@@ -56,6 +78,10 @@ cd ~/workspace/pos-sales-agent-site
 python3 -m http.server 8000
 # then open http://localhost:8000/
 ```
+
+Note: the service worker (and therefore the install prompt) only works
+over http(s), not from a `file://` open — serve the folder as above to
+test the PWA parts.
 
 ## Next step (not done here)
 
